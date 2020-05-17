@@ -1,7 +1,14 @@
-# server-time
+# `server-time`
+This makes the client use the Discord timestamp instead of the time it received the message.
+
+## Weechat
 `/set irc.server_default.capabilities server-time`
 
-# echo-message
+# `echo-message`
+The client will wait for the message to be echoed back to it before it displays it on the screen.
+This has the benefit of feedback on when your message was actually sent to discord, and correct formatting shown.
+## Weechat
+
 `/set irc.server_default.capabilities echo-message`
 
 ```diff
